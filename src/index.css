@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans Tamil", "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-brand-50: #eff5ff;
+  --color-brand-100: #dbeafe;
+  --color-brand-200: #bfdbfe;
+  --color-brand-500: #1d5ed6;
+  --color-brand-600: #1248ad;
+  --color-brand-700: #0b3b8c;
+  --color-brand-800: #092f70;
+  --color-brand-900: #072252;
+  --color-saffron-50: #fff8ed;
+  --color-saffron-100: #ffeed2;
+  --color-saffron-400: #fb923c;
+  --color-saffron-500: #f07d1a;
+  --color-saffron-600: #d9640b;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #f8fafc;
+    color: #0f172a;
+    overflow-x: hidden;
+  }
+
+  :focus-visible {
+    outline: 2px solid #1248ad;
+    outline-offset: 2px;
+  }
+}
+
+.tamil-leading {
+  line-height: 1.75;
+}
+
+.gradient-hero {
+  background: linear-gradient(135deg, #072252 0%, #0b3b8c 55%, #1248ad 100%);
+}
+
+.saffron-accent-bar {
+  background: linear-gradient(90deg, #f07d1a 0%, #fbbf24 50%, #f07d1a 100%);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .print-container {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+}
